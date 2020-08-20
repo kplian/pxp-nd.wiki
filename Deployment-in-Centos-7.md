@@ -32,7 +32,9 @@ These are the steps you need to follow to deploy a pxp-nd application in a cento
 
 ### * Extra commands Nginx
 `sudo nginx -t` for review if all setup is ok!
+
 `sudo systemctl restart nginx` //restart Nginx
+
 `service nginx restart` //another way for restart Nginx
 
 
