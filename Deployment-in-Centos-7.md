@@ -50,7 +50,7 @@ You need to have already installed Git
 
 `git clone https://github.com/kplian/pxp-nd.git`
 
-### * selinux
+### * Selinux
 now you need to give permission for selinux
 
 `chcon -Rv --type=httpd_sys_rw_content_t /your_path/pxp-nd`
