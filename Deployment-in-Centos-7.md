@@ -37,6 +37,12 @@ These are the steps you need to follow to deploy a pxp-nd application in a cento
 
 `service nginx restart` //another way for restart Nginx
 
+### * Clone Repository pxp-nd
+
+You need to have already installed Git
+
+`git clone https://github.com/kplian/pxp-nd.git`
+
 
 
 
