@@ -11,3 +11,9 @@ $ npm install passport
 Passport initialization should be done in your main app file. But previously, an <b>authentication strategy</b> must be configured. Below is the configuration for a <b>Local authentication.</b>
 
 ### Passport Strategy Local
+Passport uses what are termed strategies to authenticate requests. Strategies range from verifying a username and password. Strategies, and their configuration, are supplied via the use() function.
+
+#### 1. Install passport Local
+ ```
+$ npm install passport-local
+```
