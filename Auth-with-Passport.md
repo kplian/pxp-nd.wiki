@@ -23,7 +23,7 @@ Create a file config `src/lib/auth/passport-local.js`, a complete example config
 const passport = require('passport');
 const LocalStrategy = require('passport-local').Strategy;
 
-// Object for connect to database
+// Object for connect to database, this example using postgresSql
 const pool = require('../PgPool');
 // function for valid user password
 const validPassword = require('./passwordUtils').validPassword;
@@ -134,5 +134,30 @@ router.get('/api/logout', (req, res, next) => {
   });
 });
 ```
+
+#### 4. Configure passport
+Finally import config file passport and auth routes in your main app file;
+
+```javascript
+/*** PASSPORT CONFIG */
+const passport = require('passport');
+const session = require('express-session');
+const authRoutes = require('./src/lib/auth/authRoutes');
+
+// ...
+/*-------------- PASSPORT SETUP ----------------*/
+require('./src/lib/auth/passport-local');  // your config local strategy 
+
+app.use(passport.initialize()); // initialize passport
+// Passport will inject the user object in all its routes if it is logged in.
+app.use((req, res, next) => {
+  console.log(req.user);
+  next();
+});
+```
+
+Now you can test the configured routes.
+
+
 
 
