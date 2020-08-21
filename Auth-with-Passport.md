@@ -75,6 +75,28 @@ passport.deserializeUser((userId, done) => {
 });
 ```
 
-Create file `src/lib/auth/passwordUtils.js`, this file contents methods for valid and generate password using the library **crypto**.
+Create file `src/lib/auth/passwordUtils.js`, this file contents methods for valid and generate password using the library **crypto**, should install previos crypio `$ npm install crypto`.
+
+```javascript
+const crypto = require('crypto');
+
+function genPassword(password) {
+    var salt = crypto.randomBytes(32).toString('hex');
+    var genHash = crypto.pbkdf2Sync(password, salt, 10000, 64, 'sha512').toString('hex');
+    
+    return {
+      salt: salt,
+      hash: genHash
+    };
+}
+
+function validPassword(password, hash, salt) {
+    var hashVerify = crypto.pbkdf2Sync(password, salt, 10000, 64, 'sha512').toString('hex');
+    return hash === hashVerify;
+}
+
+module.exports.validPassword = validPassword;
+module.exports.genPassword = genPassword;
+```
 
 
