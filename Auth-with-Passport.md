@@ -23,44 +23,48 @@ Create a file config `src/lib/auth/passport-local.js`, a complete example config
 const passport = require('passport');
 const LocalStrategy = require('passport-local').Strategy;
 
-// Object fot connect to database
+// Object for connect to database
 const pool = require('../PgPool');
+// function for valid user password
 const validPassword = require('./passwordUtils').validPassword;
 
+// Params for login method
 const customFields = {
     usernameField: 'username',
     passwordField: 'password'
 };
 
+// This method is used to verify the user's data, it determines if the user is valid.
 const verifyCallback = (username, password, done) => {
     pool.query('select * from pxp."user1" where username=$1', [username])
-        .then(({ rows }) => {
-            const user = rows[0];
+    .then(({ rows }) => {
+        const user = rows[0];
 
-            if (!user) { return done(null, false) }
+        if (!user) { return done(null, false) }
 
-            const isValid = validPassword(password, user.hash, user.salt);
+        const isValid = validPassword(password, user.hash, user.salt);
 
-            if (isValid) {
-                return done(null, user);
-            } else {
-                return done(null, false);
-            }
-        })
-        .catch((err) => {
-            console.log('err', err);
-            done(err);
-        });
+        if (isValid) {
+            return done(null, user);
+        } else {
+            return done(null, false);
+        }
+    })
+    .catch((err) => {
+        done(err);
+    });
 }
 
+// Define strategy Passport Local
 const strategy = new LocalStrategy(customFields, verifyCallback);
-
 passport.use(strategy);
 
+// This method is used to store the user identifier locally.
 passport.serializeUser((user, done) => {
     done(null, user.id);
 });
 
+// This method is used to extract user data.
 passport.deserializeUser((userId, done) => {
     pool.query('select * from pxp."user1" where id=$1', [userId])
         .then(({ rows }) => {
@@ -70,5 +74,7 @@ passport.deserializeUser((userId, done) => {
         .catch(err => done(err))
 });
 ```
+
+Create file `src/lib/auth/passwordUtils.js`, this file contents methods for valid and generate password using the library *crypto*.
 
 
