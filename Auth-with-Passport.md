@@ -17,3 +17,7 @@ Passport uses what are termed strategies to authenticate requests. Strategies ra
  ```
 $ npm install passport-local
 ```
+#### 2. Configure Passport Local Strategy
+
+
+
