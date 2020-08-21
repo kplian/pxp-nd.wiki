@@ -75,7 +75,8 @@ passport.deserializeUser((userId, done) => {
 });
 ```
 
-Create file `src/lib/auth/passwordUtils.js`, this file contents methods for valid and generate password using the library **crypto**, should install previos crypio `$ npm install crypto`.
+Create file `src/lib/auth/passwordUtils.js`, this file contents methods for valid and generate password using the library **crypto**.
+Should install previos crypio `$ npm install crypto`:
 
 ```javascript
 const crypto = require('crypto');
@@ -97,6 +98,33 @@ function validPassword(password, hash, salt) {
 
 module.exports.validPassword = validPassword;
 module.exports.genPassword = genPassword;
+```
+
+#### 3. Define auth routes
+For example create file `src/lib/auth/authRoutes.js`, set the following routes:
+
+```javascript
+const { Router } = require('express');
+const router = Router();
+const passport = require('passport');
+const { validPassword } = require('./passwordUtils');
+
+// endPoint for register user
+router.post('/api/register', (req, res, next)=>{ //callback for register user });
+
+// endPoint for login user, using localStrategy
+router.post('/api/login', function(req, res, next) {
+  passport.authenticate('local', function(err, user, info) {
+    console.log(err, user, info)
+    if (err) { return next(err); }
+    if (!user) { return res.status(400).send({ message: 'Invalid username or password'}); }
+    req.logIn(user, function(err) {
+      if (err) { return next(err); }
+      // custom response for user login valid
+      return res.status(200).send(user);
+    });
+  })(req, res, next);
+});
 ```
 
 
