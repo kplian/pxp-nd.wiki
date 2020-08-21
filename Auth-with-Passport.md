@@ -18,6 +18,57 @@ Passport uses what are termed strategies to authenticate requests. Strategies ra
 $ npm install passport-local
 ```
 #### 2. Configure Passport Local Strategy
+Create a file config `src/lib/auth/passport-local.js`, a complete example configuration is shown below:
+```javascript
+const passport = require('passport');
+const LocalStrategy = require('passport-local').Strategy;
 
+// Object fot connect to database
+const pool = require('../PgPool');
+const validPassword = require('./passwordUtils').validPassword;
+
+const customFields = {
+    usernameField: 'username',
+    passwordField: 'password'
+};
+
+const verifyCallback = (username, password, done) => {
+    pool.query('select * from pxp."user1" where username=$1', [username])
+        .then(({ rows }) => {
+            const user = rows[0];
+
+            if (!user) { return done(null, false) }
+
+            const isValid = validPassword(password, user.hash, user.salt);
+
+            if (isValid) {
+                return done(null, user);
+            } else {
+                return done(null, false);
+            }
+        })
+        .catch((err) => {
+            console.log('err', err);
+            done(err);
+        });
+}
+
+const strategy = new LocalStrategy(customFields, verifyCallback);
+
+passport.use(strategy);
+
+passport.serializeUser((user, done) => {
+    done(null, user.id);
+});
+
+passport.deserializeUser((userId, done) => {
+    pool.query('select * from pxp."user1" where id=$1', [userId])
+        .then(({ rows }) => {
+            const user = rows[0];
+            done(null, user);
+        })
+        .catch(err => done(err))
+});
+```
 
 
