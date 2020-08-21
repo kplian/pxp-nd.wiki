@@ -1,3 +1,10 @@
 ## Passport
 Passport is Express-compatible authentication middleware for Node.js. Passport's sole purpose is to authenticate requests, which it does through an extensible set of plugins known as strategies. Passport does not mount routes or assume any particular database schema, which maximizes flexibility and allows application-level decisions to be made by the developer.
-For more information visit the official Passport website: http://www.passportjs.org/
+For more information visit the official Passport website: http://www.passportjs.org
+
+## How use Passport?
+### Install
+
+```
+$ npm install passport
+```
