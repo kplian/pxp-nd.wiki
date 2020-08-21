@@ -5,4 +5,4 @@
   * [Facebook Strategy][passport]
 
 
-[passport]: https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui
+[passport]: https://github.com/kplian/pxp-nd/wiki/Auth-with-Passport
