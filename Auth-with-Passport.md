@@ -125,6 +125,14 @@ router.post('/api/login', function(req, res, next) {
     });
   })(req, res, next);
 });
+
+// endPoint for logout auth user, this method is shared with others passport strategies
+router.get('/api/logout', (req, res, next) => {
+  req.logout();
+  res.status(200).send({
+    message: 'Logout correct'
+  });
+});
 ```
 
 
