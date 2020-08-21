@@ -75,6 +75,6 @@ passport.deserializeUser((userId, done) => {
 });
 ```
 
-Create file `src/lib/auth/passwordUtils.js`, this file contents methods for valid and generate password using the library *crypto*.
+Create file `src/lib/auth/passwordUtils.js`, this file contents methods for valid and generate password using the library **crypto**.
 
 
