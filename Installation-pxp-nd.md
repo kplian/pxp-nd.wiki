@@ -1,4 +1,4 @@
-## installation
+## Installation
 
 To install pxp-nd you have to follow these steps
 
