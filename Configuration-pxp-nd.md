@@ -95,7 +95,8 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
 
 
-- Finally we have the pxp-nd working
+
+- Finally we have the pxp-nd working correctly
 
 
 
