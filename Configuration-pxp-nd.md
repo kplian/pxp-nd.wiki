@@ -46,7 +46,7 @@ DB_WRITE_CONNECTION_NAME=default
   ]
 ```
 
-- Also duplicate the file found inside src / `config.ts.sample`, and change the name for example to` config.ts`
+- Also duplicate the file found inside src / `config.ts.sample`, and change the name for example to` config.ts`.
 
 ```javascript
 export default {
@@ -66,7 +66,7 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
   `npm run build`
 
 
-- To make the synchronization we execute the following command in console
+- To make the synchronization we execute the following command in console.
 
   `typeorm schema:sync`
 
@@ -74,7 +74,7 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 - Once synchronized, we insert and execute the data that is in the file src / modules / database / `data.sql`, in our database.
 
 
-- Finally we initialize the application with the following command
+- Finally we initialize the application with the following command.
 
   `npm run dev`
 
@@ -96,7 +96,7 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
 
 
-- Finally we have the pxp-nd working correctly
+- Finally we have the pxp-nd working correctly.
 
 
 
