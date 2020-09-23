@@ -22,10 +22,10 @@ DB_WRITE_CONNECTION_NAME=default
       "name": "default",
       "type": "postgres",
       "host": "localhost",
-      "port": 5434,
+      "port": 5432,
       "username": "dbkplian",
-      "password": "admin",
-      "database": "admin",
+      "password": "postgres",
+      "database": "postgres",
       "synchronize": true,
       "logging": false,
       "entities": [
