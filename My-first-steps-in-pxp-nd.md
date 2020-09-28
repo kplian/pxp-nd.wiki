@@ -91,5 +91,17 @@ class Type extends Controller {
 export default Type;
 ```
 
+Now we can start by testing with Postman:
+
+- #### list 
+
+![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.0-9/120465155_2727568314125282_6747459808910817915_o.jpg?_nc_cat=101&_nc_sid=730e14&_nc_ohc=xAg-I_csM-UAX9oie_b&_nc_ht=scontent.fcbb1-2.fna&oh=5562a31c6d4f98562df849161275663e&oe=5F977DAF)
+
+
+- #### add
+
+![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.0-9/120436920_2727568167458630_2467080944107990879_o.jpg?_nc_cat=103&_nc_sid=730e14&_nc_ohc=-QV5eankEh0AX-ToC-E&_nc_ht=scontent.fcbb1-2.fna&oh=a337ae8e72fa342cd9d11bf7e86bde79&oe=5F996FA3)
+
+
 
 
