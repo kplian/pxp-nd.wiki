@@ -99,7 +99,7 @@ export default Type;
 ```
 
 
-Now we are going to test the methods that are created by default in postman:
+##Now we are going to test the methods that are created by default in postman:
 
 - ### list 
 
@@ -139,7 +139,7 @@ And the result we get is the following
 
 ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t1.0-9/120198294_2728258877389559_5757596322289680481_o.jpg?_nc_cat=108&_nc_sid=730e14&_nc_ohc=p0TClD4zZ0cAX9MkMCW&_nc_ht=scontent.fcbb1-1.fna&oh=20d2ae93dea1a9409c1c8a9a983b8282&oe=5F9A96F4)
 
-- #### add
+- ### add
 
 `http://localhost:3000/api/ventas/Type/add`
 
@@ -201,6 +201,11 @@ And the result we get is the following
 ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.0-9/120163633_2728329610715819_7402366712951075005_o.jpg?_nc_cat=103&_nc_sid=730e14&_nc_ohc=kDff4rt9KyIAX_Gsod_&_nc_ht=scontent.fcbb1-2.fna&oh=a036d724c4ab4a1cb28dc7a3c66c4adc&oe=5F985ECC)
 
 
+-### delete
+
+`http://localhost:3000/api/ventas/Type/delete/2, As you can see at the end url we put the typeId that we want to eliminate.
+
+![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t1.0-9/120237856_2728352860713494_4736420452859886259_o.jpg?_nc_cat=108&_nc_sid=730e14&_nc_ohc=encFuvCT1AAAX-EWcm3&_nc_ht=scontent.fcbb1-1.fna&oh=ea72ac696c61de26571b73081da09cc1&oe=5F98BAB9)
 
 
 
