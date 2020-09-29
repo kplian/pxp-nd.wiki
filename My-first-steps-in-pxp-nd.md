@@ -5,7 +5,7 @@
 To start programming in pxp-nd the first thing we have to do is create a module, within that module we must create our folder structure, then we must create its controller for the entity, finally we will do tests with postman.
 
 
-Once pxp-nd is working, we are going to start creating our own module, for example with the sales name `src / modules / sales`, as we can see the pxp module` src / modules / pxp` is created by default by the system. As we can see in the image our new module would be sales, with the same structure of the pxp model (controllers, database, entity, repository).
+Once pxp-nd is working, we are going to start creating our own module, for example with the sales name `src/modules/ventas`, as we can see the pxp module` src/modules/pxp` is created by default by the system. As we can see in the image our new module would be sales, with the same structure of the pxp model (controllers, database, entity, repository).
 
 
 
@@ -99,12 +99,12 @@ export default Type;
 ```
 
 
-##Now we are going to test the methods that are created by default in postman:
+## Now we are going to test the methods that are created by default in postman:
 
 - ### list 
 
 
-Inside postman we introduce the following path `http: // localhost:3000/api/ventas/Type/list` this would be a GET method, and we send a Json in this way
+Inside postman we introduce the following path `http://localhost:3000/api/ventas/Type/list` this would be a GET method, and we send a Json in this way
 
 
 ```json
