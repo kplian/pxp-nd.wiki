@@ -3,7 +3,12 @@
 
 First we are going to see all the options of the decorators that a method has.
 
-- @Get()
+- <p style='color:blue'>@Get()</p>
+<span style="color: green"> Some green text </span>
+
+<font color="green"> Some green text </font>
+
+
 
 
 It tells us that this is a Get method, which allows us to place a parameter, the route we want regardless of the name of the method, and if we do not put the route, by default it will be the name of the method.
