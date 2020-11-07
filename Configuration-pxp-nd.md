@@ -71,8 +71,9 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
   `typeorm schema:sync`
 
 
-- Once synchronized, we insert and execute the data that is in the file src / modules / database / `data.sql`, in our database.
+- Once synchronized, we insert and execute the next command .
 
+`npm run script-loader`
 
 - Finally we initialize the application with the following command.
 
