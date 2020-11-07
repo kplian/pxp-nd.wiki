@@ -73,7 +73,9 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
 - Once synchronized, we insert and execute the next command .
 
-`npm run script-loader`
+  `npm run script-loader`
+
+
 
 - Finally we initialize the application with the following command.
 
