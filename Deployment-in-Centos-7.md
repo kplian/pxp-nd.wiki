@@ -63,7 +63,7 @@ now you need to give permission for selinux
 
 this example is for public a pxp-ui project
 
-`vim conf.d/example.kplian.com.conf`
+`vim /etc/nginx/conf.d/example.kplian.com.conf`
 
 `
 server {
@@ -77,6 +77,23 @@ server {
         }
 }         
 `
+
+this example is for public a pxp-nd with load balancing
+
+`
+upstream pxp-backend {
+        server localhost:3200;
+}
+server {
+        listen 80;
+        server_name pxp-nd.kplian.com;
+        location / {
+                proxy_pass http://pxp-backend;
+proxy_buffering off;
+        }
+}
+`
+
 
 
 
