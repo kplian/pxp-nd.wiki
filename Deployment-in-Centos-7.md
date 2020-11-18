@@ -59,6 +59,27 @@ now you need to give permission for selinux
 
 `setsebool -P httpd_can_network_connect 1`
 
+### * nginx Server Blocks (virtual host)
+
+this example is for public a pxp-ui project
+
+`vim conf.d/example.kplian.com.conf`
+
+`
+server {
+        listen 80;
+        root /your_path/favio_example;
+        index index.html;
+        server_name example.kplian.com;
+
+        location / {
+                try_files $uri $uri/ /index.html?$args;
+        }
+}         
+`
+
+
+
 
 
 
