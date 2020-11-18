@@ -65,7 +65,7 @@ this example is for public a pxp-ui project
 
 `vim /etc/nginx/conf.d/example.kplian.com.conf`
 
-`
+```json
 server {
         listen 80;
         root /your_path/favio_example;
@@ -76,11 +76,11 @@ server {
                 try_files $uri $uri/ /index.html?$args;
         }
 }         
-`
+```
 
 this example is for public a pxp-nd with load balancing
 
-`
+```json
 upstream pxp-backend {
         server localhost:3200;
 }
@@ -92,7 +92,7 @@ server {
 proxy_buffering off;
         }
 }
-`
+```
 
 
 
