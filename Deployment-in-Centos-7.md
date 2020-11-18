@@ -65,7 +65,7 @@ this example is for public a pxp-ui project
 
 `vim /etc/nginx/conf.d/example.kplian.com.conf`
 
-```json
+```javascript
 server {
         listen 80;
         root /your_path/favio_example;
@@ -80,7 +80,7 @@ server {
 
 this example is for public a pxp-nd with load balancing
 
-```json
+```javascript
 upstream pxp-backend {
         server localhost:3200;
 }
