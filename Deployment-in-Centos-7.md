@@ -94,6 +94,21 @@ proxy_buffering off;
 }
 ```
 
+for better performance add this part into your config of http {} in nginx.conf
+
+`vim /etc/nginx/nginx.conf`
+
+```javascript
+    gzip on;
+    gzip_http_version 1.1;
+    gzip_vary on;
+    gzip_comp_level 6;
+    gzip_proxied any;
+    gzip_types text/plain text/css application/json application/x-javascript text/xml application/xml application/xml+rss text/javascript application/javascript text/x-js;
+    gzip_buffers 16 8k;
+    gzip_disable "MSIE [1-6].(?!.*SV1)";
+```
+
 
 
 
