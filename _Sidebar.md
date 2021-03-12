@@ -19,4 +19,4 @@
 [google]: https://github.com/kplian/pxp-nd/wiki/Google-Strategy
 [facebook]: https://github.com/kplian/pxp-nd/wiki/Facebook-Strategy
 [jwt]: https://github.com/kplian/pxp-nd/wiki/JWT-Strategy
-[build]: https://github.com/kplian/pxp-nd/wiki/How-to-Build-backend
+[build]: https://github.com/kplian/pxp-nd/wiki/How-to-Build-your-nd-backend
