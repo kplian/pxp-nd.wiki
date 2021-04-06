@@ -2,7 +2,7 @@
 
 To install pxp-nd you have to follow these steps:
 
-- First we have to have node.js installed, you can download it by clicking on the following link <https://nodejs.org/es/> you must download the version
+- First we have to have node.js installed, you can download it by clicking on the following link <https://nodejs.org/es/> you must download the version 12
  (
 recommended for most users).
 
