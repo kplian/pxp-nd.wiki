@@ -1,5 +1,5 @@
 ## Configuration 
-Once the application is installed, you can create configuration files, inside the root folder of your project, these files can be created as a copy of the sample files: `.env.sample`,` ormconfig.js.sample`, src / `config.ts.sample`. for example:
+Once the application is installed, you can create configuration files, inside the root folder of your project, these files can be created as a copy of the sample files: `.env.sample`,` ormconfig.json.sample`,  src/`config.ts.sample`. for example:
 
 - Duplicate the file `.env.sample` and change the name of the file for example` .env`, in this file we can see two types of connection, the connection to save in the LOG and the WRITE connection.
 
