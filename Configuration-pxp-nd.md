@@ -89,7 +89,7 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 ```json
 {
     "username": "admin", 
-    "password": "admin", 
+    "password": "admin"
 }
 ```
 ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.0-9/120112470_2723010814581032_7209345968845212969_n.jpg?_nc_cat=100&_nc_sid=730e14&_nc_ohc=5NLTq2z3lT4AX908qES&_nc_oc=AQkYdzQFEiWrQGNBiqUOl8gOl4virXdShPuL44OlH5CIYgdDPnlGHmx-WSE7otF-zps&_nc_ht=scontent.fcbb1-2.fna&oh=d9fccbcb8110136a89642436fa8b80d9&oe=5F8FA76D)
