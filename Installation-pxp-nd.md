@@ -29,6 +29,10 @@ recommended for most users).
 
   `cd pxp-nd`
 
+- In the latest versions of Node.js when we use npm to install or update a dependency we can have an error with the npm security audits and 
+  vulnerabilities, we can avoid that error before installing the dependencies using the following command in the console.
+
+   `npm npm cache clean --force`
 
 - Inside the pxp-nd folder we execute the following command in the console, to begin the installation of all the dependencies.
 
