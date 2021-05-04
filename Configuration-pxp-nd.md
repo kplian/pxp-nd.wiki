@@ -13,7 +13,7 @@ DB_LOG_CONNECTION_NAME=default
 DB_WRITE_CONNECTION_NAME=default
 ```
 
-- Duplicate the file `ormconfig.js.sample`, and change the name of the file, for example` ormconfig.js` this file allows us to use the typeorm tools and place your own configuration options for connection to the database.
+- Duplicate the file `ormconfig.json.sample`, and change the name of the file, for example` ormconfig.js` this file allows us to use the typeorm tools and place your own configuration options for connection to the database.
 
 
  ```json
