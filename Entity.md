@@ -106,4 +106,8 @@ export default class Product extends BaseEntity {
 }
 ```
 
-In the following link you can find more information on how to create an entity in typeorm https://typeorm.io/#/entities
+In the following link you can find more information on how to create an entity in [typeorm](https://typeorm.io/#/entities)
+
+
+
+
