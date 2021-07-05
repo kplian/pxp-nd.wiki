@@ -79,6 +79,9 @@ Specify an empty property name when done
 √ Enter PXP module name (pxp): ... shop
 ```
 
+- When creating the entity it must be inherited from the **pxpEntity** as follows
+import {PxpEntity} from '@ pxp-nd / entities';
+
 - Finally we have created our first Product entity.
 
 ```
@@ -92,8 +95,10 @@ import {
 	Column
 } from 'typeorm';
 
+import { PxpEntity } from '@pxp-nd/entities';
+
 @Entity({ name: 'product' })
-export default class Product extends BaseEntity {
+export default class Product extends PxpEntity {
 
 	@PrimaryGeneratedColumn({ name: 'productId' })
 	productId: number;
