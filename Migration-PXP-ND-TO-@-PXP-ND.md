@@ -10,19 +10,55 @@ To carry out the migration, of a project that has its own entities and controlle
  
    `pxp --newBackend kplian-Backend`
 
-   ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/202194813_123632113230442_1094206065497397575_n.jpg?_nc_cat=101&ccb=1-3&_nc_sid=730e14&_nc_ohc=jWm_5V4B808AX9FYR88&_nc_ht=scontent.fcbb1-2.fna&oh=b3d723991782e2365adf29efbd7134f8&oe=60CE757E)
-
    This command will install an initial structure and configuration of an **pxp-nd app**
 
-     ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/202286916_123649799895340_3209732985901435009_n.jpg?_nc_cat=100&ccb=1-3&_nc_sid=730e14&_nc_ohc=lVvP2vHi3oAAX-_HL6v&_nc_ht=scontent.fcbb1-2.fna&oh=46c504531535dec3aa33450df4dea763&oe=60CEC61E)
+     ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t39.30808-6/217932709_133414655585521_5448616039037973684_n.jpg?_nc_cat=107&ccb=1-3&_nc_sid=730e14&_nc_ohc=kbzIMjuGlAcAX8XJ97V&_nc_ht=scontent.fcbb1-1.fna&oh=e407e32178843e6ee48bcc7d924decbc&oe=60F2B9C5)
 
 3. Copy the same environment variables from your project into the **.env** file
 
-   ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/201795368_123650853228568_7774321014081814849_n.jpg?_nc_cat=100&ccb=1-3&_nc_sid=730e14&_nc_ohc=OIwTk_rZNgcAX-ImZ7U&_nc_ht=scontent.fcbb1-2.fna&oh=1a67e22a40037da6f36f5dfa2d2ec004&oe=60CEA6AF)
+ ```javascript
+##############################APP ENV VARIABLES#####################
+NODE_ENV=development 
+##development, production
+PORT=3003
+WHITE_LIST=http://localhost:3000
+#### PASSPORT ##########
+SECRET=secretKey2020
+
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_SECRET_ID=your_google_secrect_id
+
+FACE_CLIENT_ID=your_facebook_client_id
+FACE_SECRET_ID=your_facebook_secrect_id
+
+DB_LOG_CONNECTION_NAME=default
+DB_WRITE_CONNECTION_NAME=default
+```
 
 4. Now copy the configuration from **ormconfig** to connect to your database. **Don't replace the whole file**, you just need to change the fields: **type**, **host**, **port**, **username**, **password**, **database**.
 
-   ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t1.6435-9/201393824_123653156561671_8738486128646540614_n.jpg?_nc_cat=109&ccb=1-3&_nc_sid=730e14&_nc_ohc=m6rIo41Np9wAX82p_B0&_nc_ht=scontent.fcbb1-1.fna&oh=8a0f4a74d2f8cc7979fcd8c39e135b19&oe=60CF873D)
+ ```javascript
+const { createConnections } = require('@pxp-nd/core');
+
+/** You can use these parameters
+ * synchronize: boolean, - Indicates if database schema should be auto created on every application launch. 
+ *                         Be careful with this option and don't use this in production -
+ *                         otherwise you can lose production data. 
+ * logging: boolean,     - If set to true then query and error logging will be enabled.
+**/
+const connection = {
+  name: 'default',
+  type: 'postgres',
+  host: 'localhost',
+  port: 5432,
+  username: 'postgres',
+  password: 'postgres',
+  database: 'dbkplian',
+  synchronize: true,
+};
+
+module.exports = createConnections(connection);
+```
 
    It is very important to keep the other configuration data for the proper functioning of the project.
 
@@ -30,7 +66,14 @@ To carry out the migration, of a project that has its own entities and controlle
 
 5. You can also replace the **src/config.ts** file, if you have a different configuration.
 
-   ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t1.6435-9/199266653_123654689894851_8528526893247656533_n.jpg?_nc_cat=111&ccb=1-3&_nc_sid=730e14&_nc_ohc=3Jh2TLIWr5oAX86Toax&_nc_ht=scontent.fcbb1-1.fna&oh=fd995c316b26ddbe161c7af88a2ef270&oe=60CE30E2)
+ ```javascript
+export default {
+  defaultDbSettings: 'Orm', // Orm, Procedure, Query
+  apiPrefix: '/api',
+  logDuration: true
+};
+
+```
 
 6. Copy the entities, controllers, etc. that are specific to your project inside the **src/modules** folder, if you have this structure in a repository, for example **git** or **gitlab**, you can perform a **git clone** inside this folder.
 
