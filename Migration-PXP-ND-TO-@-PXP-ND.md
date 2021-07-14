@@ -53,16 +53,11 @@ const connection = {
   port: 5432,
   username: 'postgres',
   password: 'postgres',
-  database: 'dbkplian',
-  synchronize: true,
+  database: 'ddkplian-nd',
 };
 
 module.exports = createConnections(connection);
 ```
-
-   It is very important to keep the other configuration data for the proper functioning of the project.
-
-   ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/198740339_123654103228243_626611164433717509_n.jpg?_nc_cat=103&ccb=1-3&_nc_sid=730e14&_nc_ohc=qe3tZ27_IHQAX_g11-k&_nc_ht=scontent.fcbb1-2.fna&oh=f370805ca0c21b2bfa72389cab9ca6f8&oe=60CEA29F)
 
 5. You can also replace the **src/config.ts** file, if you have a different configuration.
 
@@ -77,7 +72,7 @@ export default {
 
 6. Copy the entities, controllers, etc. that are specific to your project inside the **src/modules** folder, if you have this structure in a repository, for example **git** or **gitlab**, you can perform a **git clone** inside this folder.
 
-   ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t1.6435-9/202068474_123655813228072_1016649889445191054_n.jpg?_nc_cat=108&ccb=1-3&_nc_sid=730e14&_nc_ohc=GBAihKJA3RwAX8pTADO&_nc_ht=scontent.fcbb1-1.fna&oh=50ecf179162696606be7f03e600264e4&oe=60CF93CB)
+   ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t39.30808-6/217765020_134173558842964_8345183282700371631_n.jpg?_nc_cat=111&_nc_rgb565=1&ccb=1-3&_nc_sid=730e14&_nc_ohc=FvYx9FJHvTwAX-kJKNv&_nc_ht=scontent.fcbb1-1.fna&oh=a20005d85e6ac5f92ad78bb9ff31663e&oe=60F3B7D7)
 
 7. Now you need to update your project dependencies on all necessary files.
 
@@ -85,21 +80,21 @@ export default {
 
     **Before**
 
-     ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/201986082_123661093227544_1200594257719924175_n.jpg?_nc_cat=100&ccb=1-3&_nc_sid=730e14&_nc_ohc=_jyDvNoVSvIAX_xwIoS&_nc_ht=scontent.fcbb1-2.fna&oh=1b30c949ea4c6bec8f1d44840a3a0c62&oe=60CF1139)
+     `import { PxpEntity } from '../../../lib/pxp';`
 
     **Now**
 
-     ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t1.6435-9/202221663_123661736560813_6637115452551786260_n.jpg?_nc_cat=110&ccb=1-3&_nc_sid=730e14&_nc_ohc=WF-LKegPenkAX-FuO_7&_nc_ht=scontent.fcbb1-1.fna&oh=765d5b3c28886a023e1293f4e4e535ae&oe=60CF6822)
+     `import { PxpEntity } from '@pxp-nd/entities';`
 
   - In controllers change the import of Controller class and decorators:
 
      **Before**
 
-    ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/199033091_123662099894110_7788775960338858510_n.jpg?_nc_cat=106&ccb=1-3&_nc_sid=730e14&_nc_ohc=-badwaXCJuAAX8kn6wl&_nc_ht=scontent.fcbb1-2.fna&oh=5e0e2fde1ef51502d20c36745644554f&oe=60CE825B)
+    `import { Controller, Model, Route} from '../../../lib/pxp/Controller';`
 
      **Now**
 
-    ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/199976768_123664309893889_2690847027351873707_n.jpg?_nc_cat=106&ccb=1-3&_nc_sid=730e14&_nc_ohc=6Hj8LWObXDEAX-TmrLj&_nc_ht=scontent.fcbb1-2.fna&oh=8cac7ffb273dc9d31b82dd180aee03dd&oe=60CF0E0E)
+    `import { Controller, Model, Route} from '@pxp-nd/core';`
 
   - All pxp-nd entities are available for import in **@pxp-nd/entities**, check all the classes and functions available in the other pxp-nd modules 
     **@pxp-nd/core**, **@pxp-nd/repositories**, **@pxp-nd/auth**.
