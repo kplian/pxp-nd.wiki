@@ -65,34 +65,25 @@ DB_WRITE_CONNECTION_NAME=default
 - **ormconfig.json** This file allows us to use the typeorm tools and place your own configuration options for connection to the database.
 
  ```json
-[
-  {
-    "name": "default",
-    "type": "postgres",
-    "host": "localhost",
-    "port": 5432,
-    "username": "postgres",
-    "password": "sample",
-    "database": "dbSample",
-    "synchronize": true,
-    "logging": false,
-    "entities": [
-      "dist/modules/**/entity/*.js",
-      "node_modules/@pxp-nd/entities/**/entity/*.js"
-    ],
-    "migrations": ["src/migration/**/*.ts"],
-    "subscribers": 
-    [
-      "src/subscribers/**/*.ts", 
-      "node_modules/@pxp-nd/core/**/subscribers/*.js"
-    ],
-    "cli": {
-      "entitiesDir": "src/modules",
-      "migrationsDir": "src/migration",
-      "subscribersDir": "src/subscriber"
-    }
-  }
-]
+const { createConnections } = require('@pxp-nd/core');
+
+/** You can use these parameters
+ * synchronize: boolean, - Indicates if database schema should be auto created on every application launch. 
+ *                         Be careful with this option and don't use this in production -
+ *                         otherwise you can lose production data. 
+ * logging: boolean,     - If set to true then query and error logging will be enabled.
+**/
+const connection = {
+  name: 'default',
+  type: 'postgres',
+  host: 'localhost',
+  port: 5432,
+  username: 'postgres',
+  password: 'postgres',
+  database: 'dbkplian-nd',
+};
+
+module.exports = createConnections(connection);
 ```
 
 - You can also configure the file found inside **src/config.ts**. if you want a different configuration.
@@ -126,7 +117,7 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
   `npm run script-loader`
 
-- To test that we have everything installed and working correctly we can open Postman and use the **POST** method, place the following url `http://localhost:3000/api/auth/login`.
+- To test that we have everything installed and working correctly we can open Postman and use the **POST** method, place the following url `http://localhost:3200/api/auth/login`.
 
 - We write the following code in Json, to be able to register, as you can see in the image.
 
