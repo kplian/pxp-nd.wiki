@@ -35,8 +35,6 @@ To install @pxp-nd you have to follow these steps:
 
 - This command will install an initial structure and configuration of a @pxp-nd app
 
-   ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t1.6435-9/205141386_125591943034459_3837524165785559844_n.jpg?_nc_cat=104&ccb=1-3&_nc_sid=730e14&_nc_ohc=5cOgobszdkcAX_42Ykv&_nc_ht=scontent.fcbb1-1.fna&oh=506ffacd9df6da517008034cd7d4f85f&oe=60D5EAC9)
-
 ### Configuration
 
 Once the application is installed, you can create configuration files, inside the root folder of your project, these files are the following: **.env**, **ormconfig.json**, **src/config.ts.**
@@ -64,7 +62,7 @@ DB_WRITE_CONNECTION_NAME=default
 
 - **ormconfig.json** This file allows us to use the typeorm tools and place your own configuration options for connection to the database.
 
- ```json
+ ```
 const { createConnections } = require('@pxp-nd/core');
 
 /** You can use these parameters
