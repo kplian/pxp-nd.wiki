@@ -1,8 +1,8 @@
 ### Menu
 * [What is pxp-nd ?][What is pxp-nd]
-* [Installation pxp-nd][installation]
-* [Configuration][Configuration]
-* [My first steps in pxp-nd][steps]
+* [Installation and Configuration pxp-nd][installation]
+* [Create an entity using pxp-cli][Entity]
+* [Create a controller using pxp-cli][Controller]
 * [How to make your own method][method]
 * [Using Passport Auth][passport]
   * [JWT Strategy][jwt]
@@ -12,9 +12,9 @@
 * [How to add new Module][new-module]
 
 [What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/What-is-pxp-nd%3F
-[installation]:https://github.com/kplian/pxp-nd/wiki/Installation-pxp-nd
-[Configuration]:https://github.com/kplian/pxp-nd/wiki/Configuration-pxp-nd
-[steps]:https://github.com/kplian/pxp-nd/wiki/My-first-steps-in-pxp-nd
+[installation]:https://github.com/kplian/pxp-nd/wiki/Installation-@pxp-nd
+[Entity]:https://github.com/kplian/pxp-nd/wiki/Entity
+[Controller]:https://github.com/kplian/pxp-nd/wiki/My-controller
 [method]:https://github.com/kplian/pxp-nd/wiki/How-to-make-your-own-method
 [passport]: https://github.com/kplian/pxp-nd/wiki/Auth-with-Passport
 [google]: https://github.com/kplian/pxp-nd/wiki/Google-Strategy
