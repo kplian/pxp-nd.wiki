@@ -2,9 +2,6 @@
 
 To install @pxp-nd you have to follow these steps:
 
-- First we have to have node.js installed, you can download it by clicking on the following link https://nodejs.org/es/ you must download the version 12 ( recommended for most users).
-
- ![](https://tutorialesdeaplicaciones.com/wp-content/uploads/2020/03/Screen-Shot-2020-03-02-at-11.53.24-768x202.png)
 
 - Check the node version in the console.
 
@@ -114,18 +111,5 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 - Once synchronized, we insert and execute the next command.
 
   `npm run script-loader`
-
-- To test that we have everything installed and working correctly we can open Postman and use the **POST** method, place the following url `http://localhost:3200/api/auth/login`.
-
-- We write the following code in Json, to be able to register, as you can see in the image.
-
-```json
-{
-    "username": "admin", 
-    "password": "admin"
-}
-```
-![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.0-9/120112470_2723010814581032_7209345968845212969_n.jpg?_nc_cat=100&_nc_sid=730e14&_nc_ohc=5NLTq2z3lT4AX908qES&_nc_oc=AQkYdzQFEiWrQGNBiqUOl8gOl4virXdShPuL44OlH5CIYgdDPnlGHmx-WSE7otF-zps&_nc_ht=scontent.fcbb1-2.fna&oh=d9fccbcb8110136a89642436fa8b80d9&oe=5F8FA76D)
-
 
 - Finally we have the pxp-nd working correctly.
