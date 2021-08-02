@@ -11,6 +11,7 @@
 * [How to build your Backend][build]
 * [How to add new Module][new-module]
 * [How to make changes to the new @pxp-nd][changes]
+* [Migration pxp-nd to @pxp-nd][migration]
 * [Deployment in Centos 7][Centos]
 
 [What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/What-is-pxp-nd%3F
@@ -25,4 +26,5 @@
 [build]: https://github.com/kplian/pxp-nd/wiki/How-to-Build-your-nd-backend
 [new-module]: https://github.com/kplian/pxp-nd/wiki/How-to-include-a-module
 [changes]: https://github.com/kplian/pxp-nd/wiki/How-to-make-changes-to-the-@pxp-nd
+[migration]: https://github.com/kplian/pxp-nd/wiki/Migration-PXP-ND-TO-@-PXP-ND
 [Centos]: https://github.com/kplian/pxp-nd/wiki/Deployment-in-Centos-7
