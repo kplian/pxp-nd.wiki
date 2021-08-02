@@ -10,6 +10,7 @@
   * [Facebook Strategy][facebook]
 * [How to build your Backend][build]
 * [How to add new Module][new-module]
+* [How to make changes to the new @pxp-nd][changes]
 * [Deployment in Centos 7][Centos]
 
 [What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/What-is-pxp-nd%3F
@@ -23,4 +24,5 @@
 [jwt]: https://github.com/kplian/pxp-nd/wiki/JWT-Strategy
 [build]: https://github.com/kplian/pxp-nd/wiki/How-to-Build-your-nd-backend
 [new-module]: https://github.com/kplian/pxp-nd/wiki/How-to-include-a-module
+[changes]: https://github.com/kplian/pxp-nd/wiki/How-to-make-changes-to-the-@pxp-nd
 [Centos]: https://github.com/kplian/pxp-nd/wiki/Deployment-in-Centos-7
