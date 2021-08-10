@@ -1,6 +1,6 @@
 ### Menu
 * [What is pxp-nd ?][What is pxp-nd]
-* [Installation and Configuration pxp-nd][installation]
+* [Installation and Configuration pxp-nd][installation]*
 * [Create an entity using pxp-cli][Entity]
 * [Create a controller using pxp-cli][Controller]
 * [How to make your own method][method]
