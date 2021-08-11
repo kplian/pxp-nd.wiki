@@ -266,3 +266,91 @@ And now we can see that the updated record is returning us.
     "phone": "66666"
 }
 ```
+
+### Delete method
+
+In this case we are going to use the delete function that will receive two parameters that will be the entity and a criterion by which it will be eliminated.
+
+ ```
+@Delete('/:personId')
+    @ReadOnly(false)
+    @DbSettings('Orm')
+    async delete (params:any): Promise<any>{
+        const manager = getManager();
+        const row = await manager.findOne(PersonModel, {
+            where:{personId: params.personId}
+        
+        })
+        if (row){
+            await manager.delete(PersonModel,{
+                personId: params.personId,
+            });
+            return row;
+        } else {
+            return {
+                mesage: 'El registro no existe',
+                error: true
+            }
+        }
+        
+        
+    }
+```
+
+Now we will send the id by postman of the registry to delete.
+
+DELETE http://localhost:3200/api/backend-nd/persons/3
+And now we can see that the record has been deleted.
+
+
+ ```json
+{
+    "personId": 3,
+    "name": "Luis",
+    "phone": "44444"
+}
+```
+
+### List method
+
+ ```
+@Get('/')
+    @ReadOnly(true)
+    @DbSettings('Orm')
+    async find (params: any): Promise<any>{
+        console.log('PARAMAS', params);
+        const manager = getManager();
+
+        return await manager.find(PersonModel); 
+    }
+    
+```
+
+with this method we will be able to list all the records.
+
+GET http://localhost:3200/api/backend-nd/persons.
+
+ ```json
+[
+    {
+        "personId": 5,
+        "name": "Kplian",
+        "phone": "12345"
+    },
+    {
+        "personId": 7,
+        "name": "Diego",
+        "phone": "11111"
+    },
+    {
+        "personId": 10,
+        "name": "Ricardo",
+        "phone": "33333"
+    },
+    {
+        "personId": 4,
+        "name": "Luis",
+        "phone": "44444"
+    }
+]
+```
