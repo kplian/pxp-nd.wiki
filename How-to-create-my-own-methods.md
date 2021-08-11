@@ -129,3 +129,51 @@ To create our own methods that do not inherit from the framework, we must first 
     "count": 4
 }
 ```
+
+### Example
+
+In this example we are going to list the tasks within the person controller.
+For this we need to import the typeorm manager and the Task model, we instantiate it within our method in this way, and we will also add a filter.
+Within our method we are going to receive an advanced filter.
+
+ ```
+{
+    @Get('/')
+    @ReadOnly(true)
+    @DbSettings('Orm')
+    async find (params: any): Promise<any>{
+        console.log('PARAMAS', params);
+        const manager = getManager();
+        const tasks = await manager.find(TaskModel, {
+            where:{
+                status: params.status
+            }
+        });
+        return{
+            message: 'List of people',
+            tasks,
+        } 
+    }
+```
+
+![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t39.30808-6/236885057_2968368930045218_4746116572868822066_n.jpg?_nc_cat=108&ccb=1-4&_nc_sid=730e14&_nc_ohc=SHP0St1RtI4AX8OW9Ps&_nc_oc=AQkp-jaoElxLuPRLwHwHnxPnXkLUnOrlt-SyodGE3tHQw-WYPtlrtZKl3UThw-IcN8k&_nc_ht=scontent.fcbb1-1.fna&oh=500f46e2e88de63f8f48c654a5a41406&oe=61197689)
+
+And in Postman we can see that it is only filtering the unfinished states.
+
+ ```json
+{
+    "message": "List of people",
+    "tasks": [
+        {
+            "taskId": 9,
+            "description": "task 4",
+            "status": "unfinished"
+        },
+        {
+            "taskId": 10,
+            "description": "task 5",
+            "status": "unfinished"
+        }
+    ]
+}
+```
