@@ -177,3 +177,42 @@ And in Postman we can see that it is only filtering the unfinished states.
     ]
 }
 ```
+
+### Method to create a new record
+
+Basically this would be the code necessary to create a new record where we send our variables that are in our entity.
+
+ ```
+import { Controller, Route, Post, DbSettings, ReadOnly, Get} from '@pxp-nd/core';
+import { getManager } from 'typeorm';
+import TaskModel from '../entity/Task';
+import PersonModel from '../entity/Person';
+
+
+@Route('/persons')
+export default class Person extends Controller {
+
+    @Post('/')
+    @ReadOnly(false)
+    @DbSettings('Orm')
+    async create (params: any): Promise<any>{
+        const manager = getManager();
+        const person = await manager.save(PersonModel, {
+            name: 'Kplian',
+            phone: '12345',
+        });
+        console.log(person);
+        return person;  
+    }
+```
+
+Now we are going to test this service which is of the **Post** type, http://localhost:3200/api/backend-nd/persons
+Where we can see what the exact data we have sent is.
+
+ ```json
+{
+    "name": "Kplian",
+    "phone": "12345",
+    "personId": 1
+}
+```
