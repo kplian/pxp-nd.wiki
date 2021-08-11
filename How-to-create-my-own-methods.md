@@ -226,33 +226,43 @@ Where we can see what the exact data we have sent is.
 We are going to use the update function of manager that will receive three parameters that are PersonModel, the criteria by which it will be updated, and finally we will pass the values to update.
 
  ```
-@Patch('/')
+@Patch('/:personId')
     @ReadOnly(false)
     @DbSettings('Orm')
     async update (params: any): Promise<any>{
         const manager = getManager();
         
-        const { name, phone } = params;
-        
-        return await manager.update(PersonModel, {
+        await manager.update(PersonModel, {
             personId: params.personId,
          }, {
             name: params.name,
             phone: params.phone,
+        });
+        return await manager.findOne(PersonModel, {
+            where:{personId: params.personId}
         })
         
     }
+   
 ```
 
 Now we will send a json per postman as follows to update our record.
 
- PATCH http://localhost:3200/api/backend-nd/persons/
+ PATCH http://localhost:3200/api/backend-nd/persons/1
 
  ```json
 {
-    "name": "Luis",
-    "phone": "44444",
-    "personId": 4
+    "name": "Lucas",
+    "phone": "66666",
 }
 ```
 
+And now we can see that the updated record is returning us.
+
+ ```json
+{
+    "personId": 1,
+    "name": "Lucas",
+    "phone": "66666"
+}
+```
