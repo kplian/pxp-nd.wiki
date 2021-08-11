@@ -197,12 +197,16 @@ export default class Person extends Controller {
     @DbSettings('Orm')
     async create (params: any): Promise<any>{
         const manager = getManager();
+
+        console.log('PARAMS', params);
+        const { name, phone } = params;
+        
         const person = await manager.save(PersonModel, {
-            name: 'Kplian',
-            phone: '12345',
+            name,
+            phone, 
         });
-        console.log(person);
-        return person;  
+        return person;
+    
     }
 ```
 
