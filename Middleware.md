@@ -112,3 +112,5 @@ If we change the value of the pxp-user header, it would return the following err
     "mesage": "invalid pxp user"
 }
 ```
+
+We can use the middleware to do this type of injection, to control the request headers, for example.
