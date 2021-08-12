@@ -32,3 +32,53 @@ we are going to create a new file in src/middlewares, in this file we are going 
    - **next**
 
      It is a callback type function that tells us if the request is going to continue or if this function is going to be rejected, it receives a parameter that is an error, if an error occurs, the error can be sent as a parameter to this function that will stop the request and go send the error as an answer.
+
+This is the middleware function.
+
+```
+ export function customMiddleware (request:any, response:any, next:any){
+    console.log (request.headers)
+    next ();
+
+};
+```
+
+Now we are going to test our service in postman GET http://localhost:3200/api/backend-nd/persons 
+By making the request for our service we can see that it is working correctly by returning us the list of all registered people.
+
+```
+[
+    {
+        "personId": 4,
+        "name": "Luis",
+        "phone": "44444",
+        "tasks": [
+            {
+                "taskId": 12,
+                "description": "task 6",
+                "status": "unfinished",
+                "personId": 4
+            },
+            {
+                "taskId": 13,
+                "description": "task 7",
+                "status": "unfinished",
+                "personId": 4
+            }
+        ]
+    },
+    {
+        "personId": 5,
+        "name": "Kplian",
+        "phone": "12345",
+        "tasks": []
+    },
+    {
+        "personId": 9,
+        "name": "Diego",
+        "phone": "11111",
+        "tasks": []
+    },
+
+]
+```
