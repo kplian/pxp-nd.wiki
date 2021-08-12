@@ -87,7 +87,7 @@ We can see all the headers that we are sending, where we could send custom heade
 
 ![](https://scontent.fcbb1-1.fna.fbcdn.net/v/t39.30808-6/237058169_2969047186644059_5539564798170479251_n.jpg?_nc_cat=110&ccb=1-4&_nc_sid=730e14&_nc_ohc=UJz3lcdx4DsAX9yIvHb&_nc_ht=scontent.fcbb1-1.fna&oh=6d125b453a723ef0ad07c18eb967f74c&oe=611ADBB8)
 
-In this example we are going to validate that our function has the pxp-user header, which would become the following way. If we change the value of the pxp-user header it would return an error.
+In this example we are going to validate that our function has the pxp-user header, which would become the following way.
 
 ```
  export function customMiddleware (request:any, response:any, next:any){
@@ -96,9 +96,19 @@ In this example we are going to validate that our function has the pxp-user head
         next ();  
 
     } else{
-        next(new Error('invalid user pxp'));
+        response.status(401).send({
+            error: true,
+            mesage: 'invalid pxp user'   
+        })
     }
-    
-
 };
+```
+
+If we change the value of the pxp-user header, it would return the following error.
+
+```
+{
+    "error": true,
+    "mesage": "invalid pxp user"
+}
 ```
