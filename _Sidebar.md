@@ -19,7 +19,7 @@
 [installation]:https://github.com/kplian/pxp-nd/wiki/Installation-@pxp-nd
 [Entity]:https://github.com/kplian/pxp-nd/wiki/Entity
 [Controller]:https://github.com/kplian/pxp-nd/wiki/My-controller
-[method]:https://github.com/kplian/pxp-nd/wiki/How-to-make-your-own-method
+[method]:https://github.com/kplian/pxp-nd/wiki/How-to-create-my-own-methods
 [passport]: https://github.com/kplian/pxp-nd/wiki/Auth-with-Passport
 [google]: https://github.com/kplian/pxp-nd/wiki/Google-Strategy
 [facebook]: https://github.com/kplian/pxp-nd/wiki/Facebook-Strategy
