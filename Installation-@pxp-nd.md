@@ -43,7 +43,7 @@ Once the application is installed, you can create configuration files, inside th
 NODE_ENV=development 
 ##development, production
 PORT=3200
-WHITE_LIST=http://localhost:3000,http:test.kplian.com,http:test.kplian.com:3000
+WHITE_LIST=http://localhost:3000,http://localhost:3001,http:test.kplian.com,http:test.kplian.com:3000
 #### PASSPORT ##########
 SECRET=secretKey2020
 
@@ -75,7 +75,7 @@ const connection = {
   port: 5432,
   username: 'postgres',
   password: 'postgres',
-  database: 'dbkplian-nd',
+  database: 'dbpostgres',
 };
 
 module.exports = createConnections(connection);
@@ -84,12 +84,16 @@ module.exports = createConnections(connection);
 - You can also configure the file found inside **src/config.ts**. if you want a different configuration.
 
 ```javascript
-export default {
+import { IConfigPxpApp } from '@pxp-nd/core';
+
+const config: IConfigPxpApp = {
   defaultDbSettings: 'Orm', // Orm, Procedure, Query
   apiPrefix: '/api',
-  logDuration: true
+  logDuration: true,
+  showRoutes: false,
 };
 
+export default config;
 ```
 
 ### Initializing
