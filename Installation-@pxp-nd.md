@@ -118,9 +118,9 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
 - Finally we have the pxp-nd working correctly.
 
-### Additionally 
+### Authentication with pxp
 
-Additionally you can install these two libraries that are from pxp:
+The framework includes some basic security and parameterization tables (users, permissions, etc.) within the @pxp-nd/common package. To enable this functionality, follow the following steps:
 
   - **Auth**
 
