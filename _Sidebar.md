@@ -4,6 +4,7 @@
 * [Create an entity using pxp-cli][Entity]
 * [Create a controller using pxp-cli][Controller]
 * [How to make your own method][method]
+* [Middleware][Middlewares]
 * [Using Passport Auth][passport]
   * [JWT Strategy][jwt]
   * [Google Strategy][google]
@@ -20,6 +21,7 @@
 [Entity]:https://github.com/kplian/pxp-nd/wiki/Entity
 [Controller]:https://github.com/kplian/pxp-nd/wiki/My-controller
 [method]:https://github.com/kplian/pxp-nd/wiki/How-to-create-my-own-methods
+[Middlewares]:https://github.com/kplian/pxp-nd/wiki/Middleware
 [passport]: https://github.com/kplian/pxp-nd/wiki/Auth-with-Passport
 [google]: https://github.com/kplian/pxp-nd/wiki/Google-Strategy
 [facebook]: https://github.com/kplian/pxp-nd/wiki/Facebook-Strategy
