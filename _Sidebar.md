@@ -6,10 +6,6 @@
 * [How to make your own method][method]
 * [Middleware][Middlewares]
 * [Authentication][Authentications]
-* [Using Passport Auth][passport]
-  * [JWT Strategy][jwt]
-  * [Google Strategy][google]
-  * [Facebook Strategy][facebook]
 * [How to build your Backend][build]
 * [How to add new Module][new-module]
 * [How to make changes to the new @pxp-nd][changes]
@@ -24,9 +20,6 @@
 [method]:https://github.com/kplian/pxp-nd/wiki/How-to-create-my-own-methods
 [Middlewares]:https://github.com/kplian/pxp-nd/wiki/Middleware
 [Authentications]:https://github.com/kplian/pxp-nd/wiki/Authentication-through-cookies
-[passport]: https://github.com/kplian/pxp-nd/wiki/Auth-with-Passport
-[google]: https://github.com/kplian/pxp-nd/wiki/Google-Strategy
-[facebook]: https://github.com/kplian/pxp-nd/wiki/Facebook-Strategy
 [jwt]: https://github.com/kplian/pxp-nd/wiki/JWT-Strategy
 [build]: https://github.com/kplian/pxp-nd/wiki/How-to-Build-your-nd-backend
 [new-module]: https://github.com/kplian/pxp-nd/wiki/How-to-include-a-module
