@@ -32,3 +32,6 @@ _**eye**.- when these two **logDuration **options are in production, **showRoute
    `typeorm schema:sync`
 
 _**eye**.- When our project is in production, **synchronize **always has to be **false**.._
+
+3.- **.env**
+
