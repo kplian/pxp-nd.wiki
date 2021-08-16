@@ -10,7 +10,7 @@ Edit the `ormconfig.js` file, add entities from common package.
 ```javascript
 const { entities } = require('@pxp-nd/common');
 ...
-const config = {
+const connection = {
    ...
    entities,
 };
