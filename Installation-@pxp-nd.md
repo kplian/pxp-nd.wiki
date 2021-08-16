@@ -1,5 +1,7 @@
 ### Installation
 
+#### Requirement .- **Access an empty database.**
+
 To install @pxp-nd you have to follow these steps:
 
 
@@ -19,6 +21,10 @@ To install @pxp-nd you have to follow these steps:
 - Have the latest version of cli-pxp available in npm installed globally https://www.npmjs.com/package/cli-pxp.
 
   `npm install -g cli-pxp`
+
+- If you use linux or mac you can install with the following command.
+
+  `$ sudo npm install -g cli-pxp`
 
 - Check the version of the pxp in the console.
 
@@ -57,7 +63,7 @@ DB_LOG_CONNECTION_NAME=default
 DB_WRITE_CONNECTION_NAME=default
 ```
 
-- **ormconfig.json** This file allows us to use the typeorm tools and place your own configuration options for connection to the database.
+- **ormconfig.js** This file allows us to use the typeorm tools and place your own configuration options for connection to the database.
 
  ```
 const { createConnections } = require('@pxp-nd/core');
@@ -104,7 +110,7 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
   `npm run build`
 
-- To make the synchronization we execute the following command in console.
+- To make the synchronization we execute the following command in console. **Warning, never run this command if your database has content or is in production.**
 
   `typeorm schema:sync`
 
