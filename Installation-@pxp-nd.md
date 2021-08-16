@@ -124,18 +124,4 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
 - Finally we have the pxp-nd working correctly.
 
-### Authentication with pxp
-
-The framework includes some basic security and parameterization tables (users, permissions, etc.) within the @pxp-nd/common package. To enable this functionality, follow the following steps:
-
-  - **Auth**
-
-     - It contains what is necessary to initialize the creation, management and control of routes, it has a custom middleware.
-
-       `npm i @pxp-nd/auth`
-
-  - **Common**
-
-     - It contains a set of entities and controllers that will serve us in different projects in this case to perform the authentication.
-
-       `npm i @pxp-nd/common`
+- 
