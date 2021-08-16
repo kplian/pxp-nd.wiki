@@ -1,9 +1,26 @@
 # Enable Authenticacion Pxp
 
+The framework includes some basic security and parameterization tables (users, permissions, etc.) within the @pxp-nd/common package. To enable this functionality, following the steps:
+
 ### 1. Install common and auth pages
-```shell
-npm install @pxp-nd/common @pxp-nd/auth @pxp-nd/repositories
-```
+
+  - **Auth**
+
+     It contains what is necessary to initialize the creation, management and control of routes, it has a custom middleware.
+
+       ```shell
+       npm i @pxp-nd/auth
+       ```
+
+  - **Common**
+
+     It contains a set of entities and controllers that will serve us in different projects in this case to perform the authentication.
+
+       ```shell
+       npm i @pxp-nd/auth
+       ```
+
+
 
 ### 2. Set common entities
 Edit the `ormconfig.js` file, add entities from common package.
