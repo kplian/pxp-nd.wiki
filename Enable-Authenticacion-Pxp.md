@@ -2,13 +2,13 @@
 
 ### 1. Install common and auth pages
 ```shell
-npm install @pxp-nd/common @pxp-nd/auth
+npm install @pxp-nd/common @pxp-nd/auth @pxp-nd/repositories
 ```
 
 ### 2. Set common entities
 Edit the `ormconfig.js` file, add entities from common package.
 ```javascript
-const { entities } = require(@pxp-nd/common)
+const { entities } = require('@pxp-nd/common');
 ...
 const config = {
    ...
