@@ -1,6 +1,7 @@
 ### Menu
 * [What is pxp-nd ?][What is pxp-nd]
 * [Installation and Configuration pxp-nd][installation]*
+* [Enable Authenticacion PXP][auth]
 * [Create an entity using pxp-cli][Entity]
 * [Create a controller using pxp-cli][Controller]
 * [How to make your own method][method]
@@ -27,3 +28,4 @@
 [migration]: https://github.com/kplian/pxp-nd/wiki/Migration-PXP-ND-TO-@-PXP-ND
 [token]: https://github.com/kplian/pxp-nd/wiki
 [Centos]: https://github.com/kplian/pxp-nd/wiki/Deployment-in-Centos-7
+[auth]: https://github.com/kplian/pxp-nd/wiki/Enable-Authenticacion-Pxp
