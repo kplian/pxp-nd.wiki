@@ -118,10 +118,6 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 
   `npm run dev`
 
-- Once synchronized, we insert and execute the next command.
-
-  `npm run script-loader`
-
 - Finally we have the pxp-nd working correctly.
 
-- 
+- [Authenticacion Pxp](https://github.com/kplian/pxp-nd/wiki/Enable-Authenticacion-Pxp)
