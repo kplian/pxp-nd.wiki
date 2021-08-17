@@ -34,7 +34,6 @@ To install @pxp-nd you have to follow these steps:
 
   `pxp --newBackend <name of your project>`
 
-  ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/204052985_125590683034585_2842249795899274904_n.jpg?_nc_cat=100&ccb=1-3&_nc_sid=730e14&_nc_ohc=AnKc6bjf5foAX8utkPI&_nc_ht=scontent.fcbb1-2.fna&oh=c30efed78ff09249123c479f85498192&oe=60D789DA)
 
 - This command will install an initial structure and configuration of a @pxp-nd app
 
@@ -109,6 +108,10 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
 - With the following command we will compile the typescript code and convert it to javascript.
 
   `npm run build`
+
+- Before executing the synchronization consider installing the drive for the database, for example for postgres.
+
+  `npm install pg --save`
 
 - To make the synchronization we execute the following command in console. **Warning, never run this command if your database has content or is in production.**
 
