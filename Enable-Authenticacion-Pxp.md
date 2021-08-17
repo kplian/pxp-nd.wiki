@@ -33,11 +33,11 @@ const connection = {
 };
 ```
 
-### 3. Enable auth 
-Edit the `src/config.ts` file, add this configuration:
+### 3. Enable auth and run common scripts
+Edit the `src/config.ts` file, add the following session and commonScripts settings:
 ```typescript
 ...
-import { Session } from '@pxp-nd/common';
+import { Session, commonScripts } from '@pxp-nd/common';
 import {  isAuthenticated } from '@pxp-nd/auth';
 
 const config: IConfigPxpApp = {
@@ -45,6 +45,7 @@ const config: IConfigPxpApp = {
   middlewares: [ isAuthenticated ],
   session: Session,
   auth: true,
+  scripts: [...commonScripts],
 };
 ```
 ### 4. Config auth functions
@@ -62,17 +63,7 @@ class App extends PxpApp {
 }
 ```
 
-### 5. Run common scripts
-In `src/config.ts` file, add commonScripts:
-```typescript
-...
-import { ..., commonScripts } from '@pxp-nd/common';
 
-const config: IConfigPxpApp = {
-  ...
-  scripts: [...commonScripts],
-};
-```
 Now in the console, can running the `script-loader` script, this script add the necesary data in your database:
 ```shell
   npm run script-loader
