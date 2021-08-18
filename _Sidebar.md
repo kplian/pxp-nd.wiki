@@ -14,7 +14,7 @@
 * [Authentication with a JSON Web Token][token]
 * [Deployment in Centos 7][Centos]
 
-[What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/What-is-pxp-nd%3F
+[What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/Home-What-is-pxp-nd%3F
 [installation]:https://github.com/kplian/pxp-nd/wiki/Installation-pxp-nd
 [Entity]:https://github.com/kplian/pxp-nd/wiki/Entity
 [Controller]:https://github.com/kplian/pxp-nd/wiki/My-controller
