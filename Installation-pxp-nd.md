@@ -1,45 +1,46 @@
-### Installation
+## Installation
 
 #### Requirement .- **Access an empty database.**
 
-To install @pxp-nd you have to follow these steps:
+To install `pxp-nd` you have to follow these steps:
 
 
 - Check the node version in the console.
-
-   `node -v`
+   ```shell
+   node -v
+   ```
 
 - Check the version of the npm in the console.
-
-  `npm -v`
-
+   ```shell
+  npm -v
+   ```
 
 - Install typeorm globally with the following command in console.
-
-  `npm install typeorm -g`
-
-- Have the latest version of cli-pxp available in npm installed globally https://www.npmjs.com/package/cli-pxp.
-
-  `npm install -g cli-pxp`
-
+   ```shell
+  npm install typeorm -g
+   ```
+- Have the latest version of cli-pxp available in npm installed globally [Pxp cli](https://www.npmjs.com/package/cli-pxp)     
+   ```shell
+  npm install -g cli-pxp
+   ```
 - If you use linux or mac you can install with the following command.
-
-  `$ sudo npm install -g cli-pxp`
-
+   ```shell
+  $ sudo npm install -g cli-pxp
+   ```
 - Check the version of the pxp in the console.
-
-  `pxp -v`
-
+   ```shell
+  pxp -v
+   ```
 - In terminal, run the following command to install a new @pxp-nd app.
-
-  `pxp --newBackend <name of your project>`
-
+   ```shell
+  pxp --newBackend <name of your project>
+   ```
 
 - This command will install an initial structure and configuration of a @pxp-nd app
 
-### Configuration
+## Configuration
 
-Once the application is installed, you can create configuration files, inside the root folder of your project, these files are the following: **.env**, **ormconfig.json**, **src/config.ts.**
+Once the application is installed, you can create configuration files, inside the root folder of your project, these files are the following: **.env**, **ormconfig.json**, **src/config.ts.** In this link you can see more information for the correct use and [configuration](https://github.com/kplian/pxp-nd/wiki/Configuration-files)
 
 - **.env** In this file we can see two types of connection, the connection to save in the LOG and the WRITE connection.
 
@@ -64,7 +65,7 @@ DB_WRITE_CONNECTION_NAME=default
 
 - **ormconfig.js** This file allows us to use the typeorm tools and place your own configuration options for connection to the database.
 
- ```
+ ```javascript
 const { createConnections } = require('@pxp-nd/core');
 
 /** You can use these parameters
@@ -101,26 +102,26 @@ const config: IConfigPxpApp = {
 export default config;
 ```
 
-### Initializing
+## Initializing
 
 Once the configuration is finished, we initialize pxp-nd with the following console commands:
 
 - With the following command we will compile the typescript code and convert it to javascript.
-
-  `npm run build`
-
+   ```shell
+  npm run build
+  ```
 - Before executing the synchronization consider installing the drive for the database, for example for postgres.
-
-  `npm install pg --save`
-
+   ```shell
+  npm install pg --save
+   ```
 - To make the synchronization we execute the following command in console. **Warning, never run this command if your database has content or is in production.**
-
-  `typeorm schema:sync`
-
+   ```shell
+  typeorm schema:sync
+   ```
 - Finally we initialize the application with the following command.
-
-  `npm run dev`
-
+   ```shell
+  npm run dev
+   ```
 - Finally we have the pxp-nd working correctly.
 
 - [Authenticacion Pxp](https://github.com/kplian/pxp-nd/wiki/Enable-Authenticacion-Pxp)
