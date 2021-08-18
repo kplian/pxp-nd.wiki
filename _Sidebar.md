@@ -1,6 +1,6 @@
 ### Menu
 * [What is pxp-nd ?][What is pxp-nd]
-* [Installation pxp nd][Installation pxp nd]*
+* [Installation pxp nd][installation]
 * [Enable Authenticacion PXP][auth]
 * [Create an entity using pxp-cli][Entity]
 * [Create a controller using pxp-cli][Controller]
