@@ -15,7 +15,7 @@
 * [Deployment in Centos 7][Centos]
 
 [What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/What-is-pxp-nd%3F
-[installation]:https://github.com/kplian/pxp-nd/wiki/Installation-@pxp-nd
+[installation]:https://github.com/kplian/pxp-nd/wiki/Installation-pxp-nd
 [Entity]:https://github.com/kplian/pxp-nd/wiki/Entity
 [Controller]:https://github.com/kplian/pxp-nd/wiki/My-controller
 [method]:https://github.com/kplian/pxp-nd/wiki/How-to-create-my-own-methods
