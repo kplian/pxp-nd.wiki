@@ -17,7 +17,7 @@ The framework includes some basic security and parameterization tables (users, p
      It contains a set of entities and controllers that will serve us in different projects in this case to perform the authentication.
 
        ```shell
-       npm i @pxp-nd/auth
+       npm i @pxp-nd/common
        ```
 
 
