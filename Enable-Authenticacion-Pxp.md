@@ -19,7 +19,12 @@ The framework includes some basic security and parameterization tables (users, p
        ```shell
        npm i @pxp-nd/common
        ```
+  - **Repositories**
 
+
+       ```shell
+       npm i @pxp-nd/repositories
+       ```
 
 
 ### 2. Set common entities
