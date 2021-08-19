@@ -49,15 +49,7 @@ Once the application is installed, you can create configuration files, inside th
 NODE_ENV=development 
 ##development, production
 PORT=3200
-WHITE_LIST=http://localhost:3000,http://localhost:3001,http:test.kplian.com,http:test.kplian.com:3000
-#### PASSPORT ##########
-SECRET=secretKey2020
-
-GOOGLE_CLIENT_ID=your_google_client_id
-GOOGLE_SECRET_ID=your_google_secrect_id
-
-FACE_CLIENT_ID=your_facebook_client_id
-FACE_SECRET_ID=your_facebook_secrect_id
+WHITE_LIST=http://localhost:3000,http://localhost:3001
 
 DB_LOG_CONNECTION_NAME=default
 DB_WRITE_CONNECTION_NAME=default
@@ -110,9 +102,14 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
    ```shell
   npm run build
   ```
-- Before executing the synchronization consider installing the drive for the database, for example for postgres.
+- Before running the synchronization, consider installing the drive for the database for example: **postgreSQL**, **MySQL** or **MariaDB**, **SQLite**, **Microsoft SQL Server**, **sql.js**, **Oracle**.
    ```shell
   npm install pg --save
+  npm install mysql --save
+  npm install sqlite3 --save
+  npm install mssql --save
+  npm install sql.js --save
+  npm install oracledb --save
    ```
 - To make the synchronization we execute the following command in console. **Warning, never run this command if your database has content or is in production.**
    ```shell
