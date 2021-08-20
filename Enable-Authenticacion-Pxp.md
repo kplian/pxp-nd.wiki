@@ -74,7 +74,7 @@ Now in the console, can running the `script-loader` script, this script add the 
   npm run script-loader
 ```
 ### Test
-Test your configuration in Postman, add new `POST` request, with url `http:localhost:<your_port>/<your_api>/auth/login`, add body json params with this fields:
+Test your configuration in Postman, add new `POST` request, with url `http://localhost:<your_port>/<your_api>/auth/login`, add body json params with this fields:
 ```json
 {
    "username": "admin",
