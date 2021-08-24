@@ -3,9 +3,10 @@
 We are going to create a script to add new people to our person table.
 
 
-### 1. Inside our module we are going to create a folder with the name of `database` and add a file with the name `script.ts`
+### 1. Inside our module
+ we are going to create a folder with the name of `database` and add a file with the name `script.ts`
 
-### 2. run common scripts
+### 2. Run common scripts
 Edit the `src/config.ts` file, add the commonScripts settings:
 
 ```typescript
