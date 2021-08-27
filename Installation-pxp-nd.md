@@ -56,7 +56,7 @@ DB_WRITE_CONNECTION_NAME=default
 ```
 
 - **ormconfig.js** This file allows us to use the typeorm tools and place your own configuration options for connection to the database.
-
+Note: first check if your database user have grants to log into database
  ```javascript
 const { createConnections } = require('@pxp-nd/core');
 
