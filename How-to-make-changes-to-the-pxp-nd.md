@@ -1,18 +1,56 @@
-### How to make changes to the @ pxp-nd
+## How to make changes to the pxp-nd
 
-In pxp-nd in the main branch is packages, where we have all the packages that are in pxp-nd. Inside the `node_modules/pxp-nd/common/dis/entities/index.ts` file. To facilitate the task of testing the packages locally we will use the yalc library, install it globally.
+
+- Clone the repository https://github.com/kplian/pxp-nd.git
+
+- Switch to branch `main - git checkout main`.
+
+- The repository is now a set of submodules containing its own dependencies. This implies that an `npm install` must be performed on each package.
+
+
+For example inside the file `node_modules/pxp-nd/common/dis/entities/index.ts`
+
+
+It is where the entities are located, we first **import** the entities and then **export** them, we do the same for the controllers.
+
+## How to publish in npm
+
+In console we go to `pxp-nd/packages/common`, first we do an `npm run build` to test that the compilation of the changes is correct and generate the javascripts. Being an independent package, it is difficult to test the latest changes made without having to publish the library in npm.
+
+
+```
+npm run build
+```
+To publish in npm, you must log in with an npm user with the npm login command, this will ask you for a username, password and registered mail of npm.
+
+
+```
+npm login
+```
+
+Use the `npm publish` command to publish the latest package changes (Once the changes have been tested, you must move the package version to the next one depending on the criteria of the changes made, so as not to have errors when publishing inside the `package.json` file)
+
+```
+npm publish
+```
+
+Make sure to `git push` the changes made.
+
+## How to publish locally
+
+To facilitate the task of testing the packages locally we will use the **yalc** library, install it globally.
 
 ```
 npm i -g yalc
 ```
 
-On the package root use the yalc publish command to publish the library locally.
+On the package root use the `yalc publish` command to publish the library locally.
 
 ```
 yalc publish
 ```
 
-In a test project use the `yalc add @pxp-nd/core` command to add the library to your project dependencies
+In a test project use the following command to add the library to your project dependencies.
 
 ```
 yalc add @pxp-nd/core
@@ -20,34 +58,9 @@ yalc add @pxp-nd/core
 
 This way you will have a local version in your project where you can test your latest changes.
 
+Having a separate structure can be complex to understand, you must use the lerna library, which will allow us to automate some tasks jointly for all packages. The configuration and use of lerna is still under investigation.
 
-It's where we first import the entities and then export them, we do the same for the controllers.
-
-### How to post a change
-
-In the console we go to `pxp-nd/packages/common`, first we do an `npm run build` to generate the javascripts and then `npm publish` if they are not logged in will ask them to log in with an account in npm, they have to create an account in **npm** to be able to publish.
-
-```
-npm run build
-```
-
-Before doing npm publish we must change the version so as not to have any errors, you must move the version of the package to the next one depending on the criteria of the changes made in the package.json for example `" version ":" 1.1.8 "`
-
-```
-npm run publish
-```
-
-Once published we can upload our changes with `git add`, `git commit` and `git push origin main`
-
-
-
-  The npm run build command should be used to test that the build of changes is successful. As it is an independent package, it is difficult to test the latest changes made without having to publish the library in npm.
-
-
-
-  Having a separate structure can be complex to understand, you must use the **lerna **library, which will allow us to automate some tasks jointly for all packages. The configuration and use of **lerna **is still under investigation.
-
-**References:**
+### **References:**
    - https://github.com/wclr/yalc
    - https://lerna.js.org/
    - https://docs.npmjs.com/creating-and-publishing-scoped-public-packages
