@@ -68,7 +68,7 @@ scriptsArray.push({
 To persist in database don't forget to run in your console:
 `npm run script-loader` 
 
-Finally, you have to configure your UI to load the dynamic menu.
+Finally, you have to configure your UI to load the dynamic menu [How to enable dynamic Menu in UI](https://github.com/kplian/pxp-ui/wiki/How-to-enable-dynamic-Menu-from-backend)
 
 
 
