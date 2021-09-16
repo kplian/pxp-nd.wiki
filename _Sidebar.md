@@ -13,6 +13,7 @@
 * [Migration pxp-nd to @pxp-nd][migration]
 * [Authentication with a JSON Web Token][token]
 * [Deployment in Centos 7][Centos]
+* [How to enable dynamic Menu from backend][enable-menu]
 
 [What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/Home-What-is-pxp-nd%3F
 [installation]:https://github.com/kplian/pxp-nd/wiki/Installation-pxp-nd
@@ -29,3 +30,4 @@
 [token]: https://github.com/kplian/pxp-nd/wiki
 [Centos]: https://github.com/kplian/pxp-nd/wiki/Deployment-in-Centos-7
 [auth]: https://github.com/kplian/pxp-nd/wiki/Enable-Authenticacion-Pxp
+[enable-menu]: https://github.com/kplian/pxp-nd/wiki/How-to-enable-dynamic-Menu-from-backend
