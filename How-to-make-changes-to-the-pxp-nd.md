@@ -43,6 +43,11 @@ To facilitate the task of testing the packages locally we will use the **yalc** 
 ```
 npm i -g yalc
 ```
+Make sure you have generated the build.
+
+```
+npm run build
+```
 
 On the package root use the `yalc publish` command to publish the library locally.
 
