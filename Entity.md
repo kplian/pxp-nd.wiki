@@ -1,6 +1,6 @@
 ### My first entity
 
-To create a new project, we must do it inside src/modules, Within our new project we have to create the following folders: **entity**, **controllers**.
+To create a new project, we must do it inside src/modules, Within our new project we have to create the following folders: **entity** and **controllers**.
 
   ![](https://scontent.fcbb1-2.fna.fbcdn.net/v/t1.6435-9/211421571_128114959448824_1184562035183345724_n.jpg?_nc_cat=100&_nc_rgb565=1&ccb=1-3&_nc_sid=730e14&_nc_ohc=mPpUjSKnV10AX_a6-1L&_nc_ht=scontent.fcbb1-2.fna&oh=7fd6c40a1da3e0949cd1a31a9f72b4b5&oe=60E1F0B5)
 
