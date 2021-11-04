@@ -175,3 +175,22 @@ Now we can see that the productId = 1 has the name of juice.
 ```
 
 ## How to create a controller using pxp-cli
+
+To create a controller using pxp-cli:
+1.- have an entity created
+2.- create a folder with the name of controllers is where we will save our controllers
+3.- With this command we can see all the options that pxp-cli has:
+
+`pxp --help`
+
+4.- To create a controller we will use the following command.
+
+`pxp --controller`
+
+To create our controller, it will ask us for the following information:
+
+- Controller name
+- Create a default route
+- We will select our modules
+- Configure default model Entity (yes)
+- And finally, we select our entity
