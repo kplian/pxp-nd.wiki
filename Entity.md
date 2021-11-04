@@ -80,9 +80,9 @@ Specify an empty property name when done
 ```
 
 - When creating the entity it must be inherited from the **pxpEntity** as follows
-import {PxpEntity} from '@ pxp-nd / entities';
+import { PxpEntity } from '@pxp-nd/entities';
 
-- Finally we have created our first Product entity.
+- Finally, we have created our first Product entity.
 
 ```
 import {
@@ -111,7 +111,7 @@ export default class Product extends PxpEntity {
 }
 ```
 
-In the following link you can find more information on how to create an entity in [typeorm](https://typeorm.io/#/entities)
+In the following link, you can find more information on how to create an entity in [typeorm](https://typeorm.io/#/entities)
 
 
 
