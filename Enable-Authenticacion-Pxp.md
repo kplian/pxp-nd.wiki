@@ -67,7 +67,15 @@ class App extends PxpApp {
   }
 }
 ```
+After making the settings in the `ormconfig.js`, `config.ts`, and `app.ts` files, you must rerun the following commands:
 
+```shell
+  npm run build
+```
+
+```shell
+  npm typeorm schema:sync
+```
 
 Now in the console, can running the `script-loader` script, this script add the necesary data in your database:
 ```shell
