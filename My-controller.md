@@ -1,7 +1,7 @@
-### Controller
+## Controller
 
-A controller is a class that extends from a controler we import it from the pxp-nd/core module.
-Receive a configuration through decorators for example `@Route('/ product')` which is also in pxp-nd/core`
+A controller is a class that extends from a controller we import from the pxp-nd/core module.
+Receive a configuration through decorators for example `@Route('/product')` which is also in pxp-nd/core`
 When we extend from the Controller class, we inherit four basic methods: **list**, **add**, **edit**, **delete**.
 
 For these default methods to work for you, you have to tell it what your model is, for example `@Model('shop/Product')`, if you don't use your model you can also create your own methods.
@@ -23,7 +23,7 @@ Now we are going to test the methods that are created by default in [postman](ht
 
 - **add** 
 
-  Inside postman we introduce the following path POST `http://localhost:3200/api/shop/products/add `this would be a POST method, and we send a Json in this way.
+  Inside postman, we introduce the following path POST `http://localhost:3200/api/shop/products/add `this would be a POST method, and we send a Json in this way.
 
 ```json
 {
@@ -173,3 +173,5 @@ Now we can see that the productId = 1 has the name of juice.
     "description": "coffee"
 }
 ```
+
+## How to create a controller using pxp-cli
