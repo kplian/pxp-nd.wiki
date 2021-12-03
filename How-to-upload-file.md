@@ -1,6 +1,5 @@
-For default pxp-nd has a static menu provided for UI app. To enable a dynamic menu from backend, you need to modify the config.ts file of the backend:
+Uploadning diles is a simple task with pxp-hd, here is an example:
 
-Original: 
 <pre>
 import { IConfigPxpApp } from '@pxp-nd/core';
 import { Session, commonScripts } from '@pxp-nd/common';
