@@ -1,4 +1,4 @@
-Uploadning diles is a simple task with pxp-hd, here is an example:
+Uploading files is a simple task with pxp-nd, here is an example:
 
 <pre>
 import {
@@ -12,7 +12,7 @@ class Test extends Controller {
     async  uploadFileToS3(params: Record<string, unknown>, manager: EntityManager): Promise<any> {
          console.log(params)
          let myFile : any  = params.myFile;
-         //move to the final part (you need to have a folder called upload_folder in the rro of you project chmod 665
+         //move to the final path  (you need to have a folder called upload_folder in the root of you project (chmod 665  need verify)
          await __( myFile.mv('./upload_folder/' + myFile.name));
          return {success: false, message: `test uploal dfile`} 
     }
