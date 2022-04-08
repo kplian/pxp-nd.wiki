@@ -5,6 +5,6 @@ It's the new backend of the pxp framework, it is written in node.js and uses an 
 
 ### Requirements
 
- First we have to have node.js installed, you can download it by clicking on the following link https://nodejs.org/es/ you must download the version 12 ( recommended for most users).
+ First we have to have node.js installed, you can download it by clicking on the following link https://nodejs.org/es/ you must download the version 14 ( recommended for most users).
 
- ![](https://tutorialesdeaplicaciones.com/wp-content/uploads/2020/03/Screen-Shot-2020-03-02-at-11.53.24-768x202.png)
+ ![](https://www.mindinventory.com/blog/wp-content/uploads/2020/05/nodejs-14.png)
