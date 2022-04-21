@@ -106,6 +106,13 @@ export default config;
 
 Once the configuration is finished, we initialize pxp-nd with the following console commands:
 
+  - **Common**
+
+     It contains a set of entities and controllers that will serve us in different projects.
+
+       ```shell
+       npm i @pxp-nd/common
+       ```
 - With the following command we will compile the typescript code and convert it to javascript.
    ```shell
   npm run build
@@ -119,7 +126,10 @@ Once the configuration is finished, we initialize pxp-nd with the following cons
   npm install sql.js --save
   npm install oracledb --save
    ```
-
+- command to synchronize the new tables to our database.
+   ```shell
+  typeorm schema:sync
+   ```
 - Finally we initialize the application with the following command.
    ```shell
   npm run dev
