@@ -1,6 +1,7 @@
 ### Menu
 * [What is pxp-nd ?][What is pxp-nd]
-* [Installation pxp nd][installation]
+* [Installation pxp-nd][installation]
+* [Basic Installation pxp-nd (no authentication, tables) ][basicInstallation]
 * [Enable Authenticacion PXP][auth]
 * [Create an entity using pxp-cli][Entity]
 * [Create a controller using pxp-cli][Controller]
@@ -18,6 +19,7 @@
 
 [What is pxp-nd]:https://github.com/kplian/pxp-nd/wiki/Home-What-is-pxp-nd%3F
 [installation]:https://github.com/kplian/pxp-nd/wiki/Installation-pxp-nd
+[basicInstallation]:https://github.com/kplian/pxp-nd/wiki/Basic-installation-pxp-nd-(no-authentication,-tables)
 [Entity]:https://github.com/kplian/pxp-nd/wiki/Entity
 [Controller]:https://github.com/kplian/pxp-nd/wiki/My-controller
 [method]:https://github.com/kplian/pxp-nd/wiki/How-to-create-my-own-methods
