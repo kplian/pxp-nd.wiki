@@ -1,6 +1,6 @@
 ## PXP-ND
 
-It's the new backend of the pxp framework, it is written in node.js and uses an orm that is typeorm. It will allow us to connect to different types of databases and to develop applications in the backend much faster.
+This is the new Framework Backend, called PXP, it is written in node.js and uses TypeOrm as our ORM. It will allow us to connect to different types of databases and to develop applications in the backend much faster.
 
 
 ### Requirements
