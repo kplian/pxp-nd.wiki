@@ -17,7 +17,7 @@ To install `pxp-nd` you have to follow these steps:
 
 - Install typeorm globally with the following command in console.
    ```shell
-  npm install typeorm -g
+  npm install typeorm@0.2.3 -g
    ```
 - Have the latest version of cli-pxp available in npm installed globally [Pxp cli](https://www.npmjs.com/package/cli-pxp)     
    ```shell
